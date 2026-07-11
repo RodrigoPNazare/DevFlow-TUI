@@ -26,3 +26,15 @@ Este projeto foi desenvolvido com foco em boas práticas de engenharia de softwa
 └── js/
     ├── app.js          # Inicialização e Event Handling
     └── terminal.js     # Lógica de processamento e comandos
+
+
+## Instruções de Uso
+Uma vez que o sistema esteja rodando no seu navegador:
+
+1. **Prompt de Comando:** O cursor estará piscando no terminal, indicando que o sistema está pronto para receber entradas.
+2. **Comandos Disponíveis:**
+   - `help`: Lista todos os comandos que você pode utilizar.
+   - `status`: Exibe informações sobre o hardware detectado (arquitetura do sistema e RAM).
+   - `about`: Exibe informações sobre a versão e o autor do projeto.
+   - `clear`: Limpa o histórico de comandos da tela.
+3. **Interação:** Digite o comando desejado e pressione `Enter` para processar a solicitação.
